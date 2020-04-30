@@ -2,7 +2,9 @@
 Pulling elements from Carbon Query Database to BHoM means extracting them from the CQD Database combined with converting them to BHoM EnvironmentalProductDeclaration Objects. In order to perform that action, the Adapter needs to be set up to access the CQD Database with user credentials. A pull request can then be given to the Adapter to pull the desired EnvironmentalProductDeclaration types. An optional CQD ActionConfig can also be used to search for specific elements in the CQD Database by id, name, or other parameters. Each of these steps is explored in greater detail below.
 
 ### Initial Adapter Setup
-In order to access the Carbon Query Database, user credentials for EC3 are required. These are the same credentials used to sign in to https://www.buildingtransparency.org/.
+In order to access the Carbon Query Database, user credentials for EC3 are required. These are the same credentials used to sign in to https://www.buildingtransparency.org/. Enter these credentials into the CQD Adapter component as shown below. If your credentials are not recognized you will see the error shown below. If you have enetered valid credentials the component will be gray, and you can proceed to the next step.
+
+![image](https://user-images.githubusercontent.com/6752345/80746733-392be080-8ad7-11ea-9ca3-62be2912a933.png)
 
 
 ### Request
