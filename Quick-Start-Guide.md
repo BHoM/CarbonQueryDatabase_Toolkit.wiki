@@ -30,4 +30,5 @@ An example CQD Config is shown below. As mentioned above, this CQD Config would 
 
 
 ### The Pull
-The pull component extracts the information from the database based on your request, and translates it to BHoM objects. An example pull is shown below for SectorEnvironmentalProductDeclarations. As no ActionConfig is specified, the Pull uses Carbon Query Database's default values, which means returning the first 100 Industry EPD's stored in the Carbon Query Database regardless of their name or other properties.
+The pull component extracts the information from the database based on your request, and translates it to BHoM objects. An example pull is shown below for SectorEnvironmentalProductDeclarations. As no ActionConfig is specified, the Pull uses Carbon Query Database's default values, which means returning the first 100 Industry EPD's stored in the Carbon Query Database regardless of their name or other properties. The image below shows the Pull Component in action, pulling EPD's per type (EnvironmentalProductDeclaration) with a CQDCOnfig specifying a search for the first 5 EPD's found with "Concrete" in the name.
+
