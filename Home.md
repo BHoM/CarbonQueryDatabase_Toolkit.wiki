@@ -1,0 +1,13 @@
+Welcome to the CarbonQueryDatabase_Toolkit wiki!
+
+This page will provide an overview of what the CarbonQueryDatabase_Toolkit does and how to use it.
+
+
+### Carbon Query Database
+
+This toolkit is designed to connect to the Carbon Query Database (https://api-ui.cqd.io/), which is the database used by the EC3 tool (https://www.buildingtransparency.org/en/). The Carbon Query Database contains a collection of Environmental Product Declarations with all of their corresponding data (manufacturer, global warming potential, verifier, etc).
+
+### Toolkit Functionality
+
+This toolkit allows for direct interaction with he CarbonQueryDatabase Environmental Product Declarations and their data within the BHoM framework. These Environmental Product Declarations can then be used with the [https://github.com/BHoM/LifeCycleAssessment_Toolkit](LifeCycleAssessment_Toolkit) to calculate values such as the Global Warming Potential of a specific BHoM object (ie a Beam) or a collection of BHoM objects (ie a building).
+
