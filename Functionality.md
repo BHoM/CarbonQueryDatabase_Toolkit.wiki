@@ -17,7 +17,7 @@ This Toolkit translates entries in the Carbon Query Database into BHoM Environme
 ![image](https://user-images.githubusercontent.com/6752345/80743978-ccaee280-8ad2-11ea-8f4b-b6cc8b4af29e.png)
 
 
-### Environmental Product Declaration Objects Relationship to BHoM Objects
+### Usage of Environmental Product Declaration Objects in the BHoM
 
 These Environmental Product Declarations can be applied to any BHoM objects to calculate their impacts accordingly. More information on assigning Environmental Product Declarations to BHoM objects and calculating impacts can be found at the [https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki](LifeCycleAssessment_Toolkit Wiki)
 
