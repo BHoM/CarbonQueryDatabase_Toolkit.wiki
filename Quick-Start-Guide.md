@@ -17,7 +17,7 @@ The requests supported for the CarbonQueryDatabase_Toolkit are quite simple; the
 
 
 ### Action config
-Pull action config is represented by `CQDConfig` and allows the user to specify additional search parameters to use when searching the Carbon Query Database as follows:
+A Pull ActionConfig is represented by `CQDConfig` and allows the user to specify additional search parameters to use when searching the Carbon Query Database as follows:
 - `Id` - The Id of the EPD on EC3 (this is equivalent to the portion of the url after the last "/" when viewing the EPD on EC3). _Note that this supersedes all below inputs, returning either the exact EPD matching the specified Id or no result if the Id is not found._
 - `Count` - The maximum amount of results to return (default 100 if not specified)
 - `NameLike` - The EPD name to search for on Carbon Query Database. This will return all EPD's that contain the specified string as part of their name.
