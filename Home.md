@@ -5,7 +5,7 @@ This page will provide an overview of what the CarbonQueryDatabase_Toolkit does 
 
 ### Carbon Query Database
 
-This toolkit is designed to connect to the Carbon Query Database (https://api-ui.cqd.io/), which is the database used by the EC3 tool (https://www.buildingtransparency.org/en/). The Carbon Query Database contains a collection of Environmental Product Declarations with all of their corresponding data (manufacturer, global warming potential, verifier, etc).
+The Carbon Query Database (https://api-ui.cqd.io/), which is the database used by the EC3 tool (https://www.buildingtransparency.org/en/). The Carbon Query Database contains a collection of Environmental Product Declarations with all of their corresponding data (manufacturer, global warming potential, verifier, etc).
 
 ### Toolkit Functionality
 
