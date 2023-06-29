@@ -16,5 +16,10 @@ This toolkit allows for direct interaction with he CarbonQueryDatabase Environme
 
 **More information on functionality can be found on the [Functionality Page](https://github.com/BHoM/CarbonQueryDatabase_Toolkit/wiki/Functionality)**
 
+### Process for Pulling Environmental Product Declarations from EC3
+When pulling from Carbon Query Database you will want to create a unique API Token from the following site: 
+[https://buildingtransparency.org/ec3/manage-apps/keys/create](https://buildingtransparency.org/ec3/manage-apps/keys/create)
+
+![image](https://github.com/BHoM/CarbonQueryDatabase_Toolkit/assets/34316256/381b13e4-d4ed-4d8c-b604-6bf6dfe1decc)
 
 **More information on how to use the toolkit can be found at the [Quick Start Guide](https://github.com/BHoM/CarbonQueryDatabase_Toolkit/wiki/Quick_Start_Guide)**
